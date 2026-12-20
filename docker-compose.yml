@@ -9,6 +9,8 @@ services:
     image: whatsapp-order-bot:latest
     container_name: whatsapp-order-bot
     restart: unless-stopped
+    # Reaps the Chromium child processes left behind when WhatsApp reconnects.
+    init: true
     env_file: .env
     environment:
       NODE_ENV: production

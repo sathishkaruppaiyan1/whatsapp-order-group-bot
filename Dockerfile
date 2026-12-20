@@ -7,6 +7,7 @@ FROM node:20-bookworm-slim
 #  - fonts: required so canvas can render badge text
 RUN apt-get update && apt-get install -y --no-install-recommends \
     chromium \
+    git \
     ca-certificates \
     fonts-dejavu-core \
     fonts-freefont-ttf \
